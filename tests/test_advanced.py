@@ -4,6 +4,8 @@ import math
 import unittest
 
 from calc.advanced import (
+import utils.transport
+import utils.session
     euler_lagrange_residual,
     finite_difference,
     q_derivative,
